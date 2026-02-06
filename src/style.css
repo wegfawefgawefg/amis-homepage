@@ -1,0 +1,138 @@
+/* black background, and purple text */
+body {
+    background-image: url('assets/bluestars2.gif');
+    background-repeat: repeat;
+    background-color: black;
+    color: purple;
+}
+
+/* more big text
+ */
+h1 {
+    font-size: 400%;
+}
+
+#marquee-container {
+    overflow: hidden;
+    white-space: nowrap;
+    width: 100%;
+    /* Adjust as needed */
+}
+
+#marquee-content {
+    display: inline-block;
+    animation: marquee 10s linear infinite;
+    /* Adjust timing as needed */
+}
+
+@keyframes marquee {
+    from {
+        transform: translateX(100%);
+    }
+
+    to {
+        transform: translateX(-100%);
+    }
+}
+
+#bf-marquee-container {
+    overflow: hidden;
+    white-space: nowrap;
+    width: 100%;
+    /* Adjust as needed */
+
+    /* make the font bigger */
+    font-size: 600%;
+}
+
+#bf-marquee-content {
+    display: inline-block;
+    animation: bf-marquee-animation 6s linear infinite alternate;
+    /* Adjust timing as needed */
+}
+
+@keyframes bf-marquee-animation {
+    0% {
+        transform: translateX(100%);
+    }
+
+    100% {
+        transform: translateX(-100%);
+    }
+}
+
+.retro-gif {
+    position: absolute;
+    /* Common styles for your GIFs */
+}
+
+/* Sample positions for each GIF */
+#gif-18 {
+    top: 10px;
+    left: 20px;
+}
+
+#gif-bluestars2 {
+    bottom: 30px;
+    right: 40px;
+}
+
+#gif-butterfly2 {
+    top: 50px;
+    right: 60px;
+}
+
+#gif-butterfly {
+    top: 70px;
+    left: 80px;
+}
+
+#gif-cncy {
+    bottom: 90px;
+    left: 100px;
+}
+
+#gif-flag-japan {
+    top: 110px;
+    right: 120px;
+}
+
+#gif-home {
+    bottom: 130px;
+    right: 140px;
+}
+
+#gif-japanbubbles {
+    top: 150px;
+    left: 160px;
+}
+
+#gif-japanwel {
+    bottom: 170px;
+    left: 180px;
+}
+
+#gif-next2 {
+    top: 190px;
+    right: 200px;
+}
+
+#gif-post1 {
+    bottom: 210px;
+    right: 220px;
+}
+
+#gif-post2 {
+    top: 230px;
+    left: 240px;
+}
+
+#gif-post3 {
+    bottom: 250px;
+    left: 260px;
+}
+
+#gif-snow0 {
+    top: 270px;
+    right: 280px;
+}
